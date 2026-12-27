@@ -1,0 +1,9 @@
+Trial,GET /tasks latency (ms),Offline-to-online sync duration (s)
+1,28.63,6.284
+2,14.34,8.462
+3,12.67,15.194
+4,14.06,9.341
+5,13.18,8.056
+Mean,16.58,9.467
+Minimum,12.67,6.284
+Maximum,28.63,15.194
