@@ -304,6 +304,10 @@ The project was functionally checked for:
 -   Presentation slides:
     `docs/MCS4302_Smart_Task_Manager_Presentation.pptx`
 
+## YouTube Link
+-  Part 1: https://youtu.be/JO0aWvF_XD8
+-  Part 2: https://youtu.be/p9Za30vB_jw
+
 ## Author
 
 **DLK Mendis**\
